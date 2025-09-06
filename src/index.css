@@ -1,0 +1,8 @@
+.nav-item{
+  border-radius: 30px;
+  margin-left: 25px;
+}
+.nav-item:hover{
+  background-color: rgb(65, 86, 94);
+  border: 1px solid black;
+}
